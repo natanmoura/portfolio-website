@@ -4,92 +4,196 @@
     {
       "name": "portfolio",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:\\Dropbox\\Projects\\website\\.claude\\serve.js", "3000"],
+      "runtimeArgs": [
+        "D:\\Dropbox\\Projects\\website\\.claude\\serve.js",
+        "3000"
+      ],
       "port": 3000
     },
     {
       "name": "zelda-horror",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["D:/Dropbox/Projects/zelda-horror/serve.py"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/zelda-horror/serve.py"
+      ],
       "port": 3457
     },
     {
       "name": "emoji-life",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/User/Documents/projects/emoji-life", "--", "--port", "5173"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "C:/Users/User/Documents/projects/emoji-life",
+        "--",
+        "--port",
+        "5173"
+      ],
       "port": 5173
     },
     {
       "name": "multidoku",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/User/Documents/projects/multidoku", "--", "--port", "5174"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "C:/Users/User/Documents/projects/multidoku",
+        "--",
+        "--port",
+        "5174"
+      ],
       "port": 5174
     },
     {
       "name": "dragon-express",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "D:/Dropbox/Projects/dragon-express", "--", "--port", "5180"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "D:/Dropbox/Projects/dragon-express",
+        "--",
+        "--port",
+        "5180"
+      ],
       "port": 5180
     },
     {
       "name": "tiny-choir",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/tiny-choir/tools/serve.cjs", "5187"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/tiny-choir/tools/serve.cjs",
+        "5187"
+      ],
       "port": 5187
     },
     {
       "name": "awesome-town",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/website/development/awesome-town-city-builder/tools/serve.js", "5182"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/website/development/awesome-town-city-builder/tools/serve.js",
+        "5182"
+      ],
       "port": 5182
     },
     {
       "name": "equus",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/website/development/equus/tools/serve.js", "5183"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/website/development/equus/tools/serve.js",
+        "5183"
+      ],
       "port": 5183
     },
     {
       "name": "blinks",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/website/development/blinks/tools/serve.js", "5184"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/website/development/blinks/tools/serve.js",
+        "5184"
+      ],
       "port": 5184
     },
     {
       "name": "paper-pets",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/website/development/paper-pets/tools/serve.js", "5186"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/website/development/paper-pets/tools/serve.js",
+        "5186"
+      ],
       "port": 5186
     },
     {
       "name": "edff",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "D:/Dropbox/Projects/exquisite-doodle-friends-forever", "--", "--port", "5188"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "D:/Dropbox/Projects/exquisite-doodle-friends-forever",
+        "--",
+        "--port",
+        "5188"
+      ],
       "port": 5188
     },
     {
       "name": "edff-check",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "D:/Dropbox/Projects/exquisite-doodle-friends-forever", "--", "--port", "5189", "--strictPort"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "D:/Dropbox/Projects/exquisite-doodle-friends-forever",
+        "--",
+        "--port",
+        "5189",
+        "--strictPort"
+      ],
       "port": 5189
     },
     {
       "name": "edff-server",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["exec", "--prefix", "D:/Dropbox/Projects/exquisite-doodle-friends-forever", "--", "wrangler", "dev", "--port", "8787", "--cwd", "D:/Dropbox/Projects/exquisite-doodle-friends-forever"],
+      "runtimeArgs": [
+        "exec",
+        "--prefix",
+        "D:/Dropbox/Projects/exquisite-doodle-friends-forever",
+        "--",
+        "wrangler",
+        "dev",
+        "--port",
+        "8787",
+        "--cwd",
+        "D:/Dropbox/Projects/exquisite-doodle-friends-forever"
+      ],
       "port": 8787
     },
     {
       "name": "splat-fur",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Dropbox/Projects/tools/threejs/splat-fur/tools/serve.js", "5191"],
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/tools/threejs/splat-fur/tools/serve.js",
+        "5191"
+      ],
       "port": 5191
     },
     {
       "name": "resume",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8123", "--directory", "C:/Users/NATAN/Downloads/resume_build"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8123",
+        "--directory",
+        "C:/Users/NATAN/Downloads/resume_build"
+      ],
       "port": 8123
+    },
+    {
+      "name": "invoice-maker",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "D:/Dropbox/Projects/tools/finances/invoice-maker/tools/serve.js",
+        "5192"
+      ],
+      "port": 5192
+    },
+    {
+      "name": "run-or-rot",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "D:/Dropbox/Projects/run-or-rot",
+        "--",
+        "--port",
+        "5193"
+      ],
+      "port": 5193
     }
   ]
 }

@@ -1697,6 +1697,126 @@ const RECIPES = [
       },
     ],
   },
+
+  {
+    slug: 'roasted-broccoli-feta-white-bean-soup',
+    title: 'Roasted Broccoli Feta White Bean Soup',
+    dish: '#4F7A3A',
+    time: '55 min',
+    servings: { n: 4, unit: 'servings' },
+    tags: ['lunch', 'dinner'],
+    keyIngredients: ['broccoli', 'feta', 'cannellini beans', 'cottage cheese'],
+    added: '2026-11-25',
+    order: 32,
+    status: 'testing',
+    components: [
+      {
+        name: 'Roast',
+        ingredients: [
+          { q: 5, u: 'cup', n: 'broccoli florets', aisle: 'Produce', note: 'cut into small pieces', buyAs: 'broccoli', buy: { q: 2, u: 'head' } },
+          { q: 1, u: null, n: 'onion', aisle: 'Produce', note: 'small yellow, quartered', buy: { q: 1, u: null } },
+          { q: 4, u: null, n: 'garlic cloves', aisle: 'Produce', buyAs: 'garlic', buy: { q: 0.4, u: 'head' } },
+          { q: 6, u: 'oz', n: 'feta', aisle: 'Dairy & Eggs', note: 'a block, about 170g', buy: { q: 170, u: 'g' } },
+          { q: 1.5, u: 'tbsp', n: 'olive oil', aisle: 'Oils & Vinegars', note: '1–2 tbsp', buy: { q: 23, u: 'mL' } },
+          { q: 1, u: 'tbsp', n: 'oregano', aisle: 'Spices & Dried Herbs', note: 'dried' },
+          { q: 1, u: 'tsp', n: 'red pepper flakes', aisle: 'Spices & Dried Herbs', buyAs: 'chili flakes' },
+          { q: null, u: null, n: 'salt', aisle: 'Spices & Dried Herbs', buy: { q: null, u: null } },
+          { q: null, u: null, n: 'black pepper', aisle: 'Spices & Dried Herbs', buy: { q: null, u: null } },
+        ],
+        steps: [
+          'Heat the oven to 400°F (200°C).',
+          'Cut the broccoli into small pieces so it cooks faster and roasts evenly.',
+          'Put the broccoli, onion, garlic and feta in an oven-safe dish. Drizzle with olive oil and season with oregano, chili flakes, salt and pepper.',
+          'Roast 35–40 minutes, until the broccoli is charred at the edges.',
+        ],
+      },
+      {
+        name: 'Blend',
+        ingredients: [
+          { q: 3, u: 'cup', n: 'vegetable broth', aisle: 'Canned & Jarred', buy: { q: 720, u: 'mL' } },
+          { q: 0.5, u: 'cup', n: 'cottage cheese', aisle: 'Dairy & Eggs', buy: { q: 125, u: 'g' } },
+          { q: 1, u: 'can', n: 'cannellini beans', aisle: 'Canned & Jarred', note: 'drained and rinsed', buy: { q: 1, u: 'can' } },
+          { q: 2, u: 'cup', n: 'baby spinach', aisle: 'Produce', buyAs: 'fresh spinach', buy: { q: 60, u: 'g' } },
+          { q: 0.5, u: null, n: 'lemon', aisle: 'Produce', note: 'zest and juice', buyAs: 'lemons', buy: { q: 1, u: null }, buyNote: 'zest — buy whole' },
+        ],
+        steps: [
+          'Tip everything from the roasting dish into a blender with the broth, cottage cheese, beans, spinach, lemon zest and juice.',
+          'Blend until smooth. Add water if it\'s too thick.',
+        ],
+      },
+      {
+        name: 'To Serve',
+        ingredients: [
+          { q: null, u: null, n: 'fresh dill', aisle: 'Produce', note: 'for garnish', buy: { q: 0.15, u: 'bunch' } },
+          { q: null, u: null, n: 'parmesan', aisle: 'Dairy & Eggs', note: 'finely grated, or manchego', buy: { q: 30, u: 'g' } },
+          { q: null, u: null, n: 'red pepper flakes', aisle: 'Spices & Dried Herbs', note: 'for sprinkling', buyAs: 'chili flakes' },
+        ],
+        steps: [
+          'Warm the soup through and ladle into bowls. Top with dill, chili flakes and parmesan.',
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: 'green-goddess-soup',
+    title: 'Green Goddess Soup',
+    dish: '#5C7A2E',
+    time: '1 hr',
+    servings: { n: 4, unit: 'servings' },
+    tags: ['lunch', 'dinner'],
+    keyIngredients: ['broccoli', 'zucchini', 'roasted garlic', 'peas'],
+    added: '2026-11-25',
+    order: 33,
+    status: 'testing',
+    components: [
+      {
+        name: 'Roast',
+        ingredients: [
+          { q: 2, u: null, n: 'zucchini', aisle: 'Produce', note: 'halved lengthwise', buy: { q: 2, u: null } },
+          { q: 2, u: null, n: 'onion', aisle: 'Produce', note: 'quartered', buy: { q: 2, u: null } },
+          { q: 3, u: null, n: 'yellow potatoes', aisle: 'Produce', note: '3–4, cut into ½–¾ inch pieces', buyAs: 'potatoes', buy: { q: 3, u: null } },
+          { q: 3, u: 'cup', n: 'broccoli florets', aisle: 'Produce', buyAs: 'broccoli', buy: { q: 1, u: 'head' } },
+          { q: 2, u: 'head', n: 'garlic', aisle: 'Produce', note: 'tops cut off', buy: { q: 2, u: 'head' } },
+          { q: 4, u: 'tbsp', n: 'olive oil', aisle: 'Oils & Vinegars', buy: { q: 60, u: 'mL' } },
+          { q: 0.5, u: 'tsp', n: 'dried thyme', aisle: 'Spices & Dried Herbs' },
+          { q: 0.5, u: 'tsp', n: 'paprika', aisle: 'Spices & Dried Herbs' },
+          { q: 0.5, u: 'tsp', n: 'red pepper flakes', aisle: 'Spices & Dried Herbs', buyAs: 'chili flakes' },
+          { q: null, u: null, n: 'salt', aisle: 'Spices & Dried Herbs', buy: { q: null, u: null } },
+          { q: null, u: null, n: 'black pepper', aisle: 'Spices & Dried Herbs', buy: { q: null, u: null } },
+        ],
+        steps: [
+          'Heat the oven to 400°F (200°C) and line a baking sheet with parchment.',
+          'Spread the zucchini, onions, potatoes, broccoli and garlic on the sheet. Drizzle with olive oil and season with thyme, paprika, chili flakes, salt and pepper.',
+          'Roast 35–45 minutes, stirring halfway, until tender and golden.',
+        ],
+      },
+      {
+        name: 'Blend',
+        ingredients: [
+          { q: 1, u: 'cup', n: 'frozen peas', aisle: 'Produce', note: 'boiled', buy: { q: 150, u: 'g' } },
+          { q: 1, u: 'cup', n: 'baby spinach', aisle: 'Produce', note: 'a handful', buyAs: 'fresh spinach', buy: { q: 30, u: 'g' } },
+          { q: 3, u: 'cup', n: 'vegetable broth', aisle: 'Canned & Jarred', note: 'plus more as needed', buy: { q: 900, u: 'mL' } },
+        ],
+        steps: [
+          'Squeeze the roasted garlic out of its skins.',
+          'Blend the roasted vegetables, garlic, peas, spinach and 3 cups broth until smooth. Add more broth to reach the consistency you like.',
+        ],
+      },
+      {
+        name: 'To Serve',
+        ingredients: [
+          { q: null, u: null, n: 'coconut milk', aisle: 'Canned & Jarred', note: 'a swirl', buy: { q: 1, u: 'can' } },
+          { q: null, u: null, n: 'pesto', aisle: 'Condiments & Sauces', note: 'a spoonful', buy: { q: 1, u: 'jar' } },
+          { q: null, u: null, n: 'sourdough bread', aisle: 'Bakery', note: 'slices', buy: { q: 1, u: 'pack' } },
+        ],
+        steps: [
+          'Top each bowl with a swirl of coconut milk and a spoonful of pesto. Serve with sourdough.',
+        ],
+        tip: 'Walnut Pesto from this collection works for the topping.',
+      },
+    ],
+  },
 ];
 
 if (typeof window !== 'undefined') {
